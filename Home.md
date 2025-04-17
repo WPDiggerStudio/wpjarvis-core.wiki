@@ -1,7 +1,9 @@
+
 Welcome to the wpjarvis-core wiki!
 
 
-## 🧠 WPJarvis Core
+
+# 🧠 WPJarvis Core
 
 **A Laravel-inspired modular framework for modern WordPress plugin development.**  
 Built for developers who want structure, speed, and simplicity when building scalable WordPress plugins.
@@ -15,7 +17,7 @@ Built for developers who want structure, speed, and simplicity when building sca
 Install via Composer:
 
 ```bash
-composer require wpjarvis/core
+composer require wpdiggerstudio/wpjarvis-core
 ```
 
 Ensure you have Composer installed and available in your PATH. If you're setting up a project using the WPJarvis scaffold, you'll also need to install the [wpjarvis](https://github.com/WPDiggerStudio/WPJarvis) CLI tool.
@@ -82,15 +84,14 @@ wpjarvis-core/
 
 ## 🧰 Development Requirements
 
-| Tool              | Version |
-|-------------------|---------|
-| PHP               | ^8.0    |
-| Composer          | Latest  |
-| WordPress         | 6.0+    |
-| WP-CLI (optional) | ^2.11.0 |
+| Tool             | Version         |
+|------------------|-----------------|
+| PHP              | ^8.0            |
+| Composer         | Latest          |
+| WordPress        | 6.0+            |
+| WP-CLI (optional)| ^2.11.0         |
 
 Also recommended:
-
 - MySQL 5.7+/MariaDB 10.3+ for Eloquent compatibility
 - Laravel Valet or LocalWP for fast local development
 
@@ -105,7 +106,6 @@ composer test
 ```
 
 Tests use:
-
 - [PHPUnit](https://phpunit.de/)
 - [Brain Monkey](https://brain-wp.github.io/BrainMonkey/)
 - [Mockery](https://github.com/mockery/mockery)
@@ -126,7 +126,6 @@ We welcome contributions from developers of all skill levels! Here's how to get 
 Report bugs or request features via [GitHub Issues](https://github.com/WPDiggerStudio/wpjarvis-core/issues)
 
 Style guide:
-
 - Follow PSR-4 autoloading
 - Stick to Laravel-style service & folder conventions
 - Document public methods with PHPDoc
