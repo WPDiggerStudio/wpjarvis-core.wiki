@@ -1,5 +1,3 @@
-# 🧠 Getting Started with WPJarvis Core
-
 Welcome to the official **WPJarvis Core** wiki!  
 This guide will help you get up and running with the framework quickly, whether you're building your first plugin or customizing an existing one.
 
