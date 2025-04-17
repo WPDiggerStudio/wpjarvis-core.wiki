@@ -24,3 +24,8 @@ You can install the core package into any plugin using Composer.
 
 ```bash
 composer require wpjarvis/core
+```
+
+_**Note:** This installs the core library, not a WordPress plugin on its own._
+
+
